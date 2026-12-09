@@ -4,8 +4,9 @@ int main() {
   int kWh;
   long long tiendien;
   tiendien=0;
+  kWh=0;
   do {
-    scanf("Nhap tong so kWh: %d", &kWh);
+    scanf("%d", &kWh);
   } while (kWh<=0);
   if (kWh<=50) {
     tiendien =+ kWh*1678;
