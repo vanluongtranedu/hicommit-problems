@@ -10,7 +10,7 @@ int main() {
   } else if (quangduong <=5){
     tienphi= 15000 + (quangduong-1)*13000;
   } else {
-    tienphi= 15000 + 5*13000 + (quangduong-6)*11000;
+    tienphi= 15000 + 5*13000 + (quangduong-5)*11000;
   }
   printf("%d", (int)tienphi);
   return 0;
