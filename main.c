@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(){
   int w, h;
-  float bmi, tinhmaubmi;
+  double bmi, tinhmaubmi;
   w=0, h = 0;
   scanf("%d %d", &w, &h);
   tinhmaubmi = (h/100.0f)*(h/100.0f);
