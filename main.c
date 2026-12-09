@@ -9,24 +9,24 @@ int main() {
     scanf("%d", &kWh);
   } while (kWh<=0);
   if (kWh<=50) {
-    tiendien =+ kWh*1678;
+    tiendien += kWh*1678;
     kWh -= 50;
   } else{
-    tiendien= kWh*1678;
+    tiendien += kWh*1678;
     kWh=0;
   }
   if (kWh<=100) {
-    tiendien =+ kWh*1734;
+    tiendien += kWh*1734;
     kWh -= 50;
   } else {
-     tiendien =+ kWh*1734;
+     tiendien += kWh*1734;
      kWh=0;
   }
   if (kWh<=200) {
-    tiendien =+ kWh*2014;
+    tiendien += kWh*2014;
     kWh -= 100;
   } else {
-     tiendien =+ kWh*2014;
+     tiendien += kWh*2014;
      kWh=0;
   }
   if (kWh<=300){
@@ -37,7 +37,7 @@ int main() {
     kWh=0;
   }
   if (kWh<=400){
-    tiendien+= kWh*2834;
+    tiendien += kWh*2834;
     kWh-=100;
   } else {
     tiendien += kWh*2834;
