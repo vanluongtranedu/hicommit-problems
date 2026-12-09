@@ -12,6 +12,7 @@ int main() {
   } else {
     tienphi= 15000 + 5*13000 + (quangduong-6)*11000;
   }
-  printf("%lf", tienphi);
+  int tienphaitra= (int)tienphi;
+  printf("%lf", tienphaitra);
   return 0;
 }
