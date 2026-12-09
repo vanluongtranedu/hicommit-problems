@@ -2,8 +2,6 @@
 
 int main() {
   double quangduong, tienphi;
-  int tienphaitra;
-  tienphaitra=0;
   do{
     scanf("%lf", &quangduong);
   } while(quangduong<=0);
@@ -14,7 +12,6 @@ int main() {
   } else {
     tienphi= 15000 + 5*13000 + (quangduong-6)*11000;
   }
-  tienphaitra= (int)tienphi;
-  printf("%lf", tienphaitra);
+  printf("%d", (int)tienphi);
   return 0;
 }
