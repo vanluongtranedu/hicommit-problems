@@ -43,9 +43,9 @@ int main() {
     kWh=0;
   }
   if (kWh > 0){
-    tiendien += kWh*2927
+    tiendien += kWh*2927;
     kWh = 0;
   }
-  printf("%lld", tiendien)
+  printf("%lld", tiendien);
   return 0;
 }
