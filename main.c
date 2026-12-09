@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main(){
   int w, h;
   float bmi;
@@ -9,13 +8,13 @@ int main(){
   } while (w>0 && w<=500 && h>0 && h <=500);
   bmi = w/((h/100)*(h/100));
   if (bmi<18.5){
-    puts("UNDERWEIGHT");
-  } else if(bmi<25){
-      puts("NORMAL");
-  } else if(bmi<30){
-      puts("OVERWEIGHT");
+    printf("UNDERWEIGHT");
+  } else if (bmi<25){
+      printf("NORMAL");
+  } else if (bmi<30){
+      printf("OVERWEIGHT");
   } else{
-      puts("OBESE");
+      print("OBESE");
   }
   return 0;
 }
