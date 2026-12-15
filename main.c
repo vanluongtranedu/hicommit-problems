@@ -1,8 +1,6 @@
 #include <stdio.h>
 
 int main() {
-  #include<stdio.h>
-int main() {
   float diem;
   do{
     printf("Nhap diem bang so thuc: ");
