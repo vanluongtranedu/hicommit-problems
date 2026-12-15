@@ -2,8 +2,8 @@
 
 int main() {
   int i=1;
+  int n;
   int sum=0;
-  int sum;
   scanf("%d", &n);
   while (i<=n) {
     sum = sum+i;
