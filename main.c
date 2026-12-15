@@ -21,6 +21,7 @@ int main() {
   } else if (y%4==0 && y%100!=0){
       if (m==2){
         maxd=29;
+      }
   }
   if (d<maxd){
     printf("VALID");
