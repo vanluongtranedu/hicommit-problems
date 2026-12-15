@@ -2,11 +2,7 @@
 
 int main() {
   float diem;
-  do{
-    printf("Nhap diem bang so thuc: ");
-    scanf("%f", &diem);
-  }while(diem<=0.0||diem<=10.0);
-  if (diem<4){
+  if (diem<4.0){
     printf("F");
   }else if (diem<=4.9){
     printf("D");
