@@ -4,15 +4,15 @@ int main() {
   float diem;
   if (diem>=9.0){
     printf("A\n");
-  }else if (diem<=8.9){
+  }else if (diem>=8.0){
     printf("B+\n");
-  }else if (diem<=7.9){
+  }else if (diem>=7.0){
     printf("B\n");
-  }else if (diem<=6.9){
+  }else if (diem>=6.5){
     printf("C+\n");
-  }else if (diem<=6.4){
+  }else if (diem>=5.5){
     printf("C\n");
-  }else if (diem<=4){
+  }else if (diem>=4){
     printf("D\n");
   }else{
     printf("F\n");
