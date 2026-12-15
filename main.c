@@ -2,7 +2,7 @@
 
 int main() {
   float diem;
-  if (diem<=10){
+  if (diem>=9.0){
     printf("A\n");
   }else if (diem<=8.9){
     printf("B+\n");
