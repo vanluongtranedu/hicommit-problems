@@ -3,8 +3,7 @@
 int main() {
   int d, m, y;
   int maxd;
-  scanf("%d %d %d", &d, &m, &y);
-  if(d<1 || m>12 || m<1 || y<0 ){
+  if(d<1 || m>12 || m<1 || y<1 ){
       printf("INVALID");
       return 0;
   }else if (m==1 || m==3 || m==5 || m==7 || m==8 || m==10 || m==12 ){
