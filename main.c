@@ -2,7 +2,7 @@
 
 int main() {
   #include<stdio.h>
-int main(){
+int main() {
   float diem;
   do{
     printf("Nhap diem bang so thuc: ");
@@ -20,7 +20,7 @@ int main(){
     printf("C+");
   }else if (diem<=7.9){
     printf("B");
-  }else if (diem<=8.4){
+  }else if (diem<=8.9){
     printf("B+");
   }else{
     printf("A");
