@@ -2,7 +2,7 @@
 
 int main() {
     int d, m, y;
-    int maxd
+    int maxd;
     if(d<1 || m<0 && m>12 || y<0 ){
         printf("INVALID");
     }
@@ -13,7 +13,7 @@ int main() {
     } else {
         max d= 28;
     }
-    if (y%400=0 || y%4==0 && y%100!=0){
+    if (y%400==0 || y%4==0 && y%100!=0){
         if (d==2){
             maxd=29;
         }
