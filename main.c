@@ -2,6 +2,7 @@
 
 int main() {
   float diem;
+  scanf("%f", &diem);
   if (diem>=9.0){
     printf("A\n");
   }else if (diem>=8.0){
@@ -12,7 +13,7 @@ int main() {
     printf("C+\n");
   }else if (diem>=5.5){
     printf("C\n");
-  }else if (diem>=4){
+  }else if (diem>=4.0){
     printf("D\n");
   }else{
     printf("F\n");
