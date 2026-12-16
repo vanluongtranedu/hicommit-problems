@@ -8,6 +8,6 @@ int main() {
     tong+= n%10;
     n /=10;
   }
-  printf("%d, tong);
+  printf("%d", tong);
   return 0;
 }
