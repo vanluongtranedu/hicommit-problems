@@ -15,7 +15,7 @@ int main() {
     }else{
       slkhong++;
     }
-    printf("%d %d %d", &slduong, slam, slkhong);
   }
+  printf("%d %d %d", &slduong, slam, slkhong);
   return 0;
 }
