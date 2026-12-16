@@ -2,9 +2,9 @@
 
 int main() {
   int n, m, i, j;
-  scanf("%d %d", &n, &m)
+  scanf("%d %d", &n, &m);
   for (i=0; i<m; i+=1){
-    print("*")
+    print("*");
   }
   return 0;
 }
