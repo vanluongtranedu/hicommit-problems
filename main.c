@@ -1,6 +1,5 @@
 #include <stdio.h>
-
-int main() 
+int main(){
   double canhai =0.00000000000;
   int n, i, dem;
   dem=0
@@ -16,9 +15,9 @@ int main()
     }
   }
   if (n==0){
-    printf("Yes")
+    printf("Yes");
   }esle if (n!=0){
-    printf("No")
+    printf("No;
   }
   return 0;
 }
