@@ -4,7 +4,7 @@ int main() {
   int n, m, i, j;
   scanf("%d %d", &n, &m);
   for (i=0; i<m; i+=1){
-    print("*");
+    printf("*");
   }
   return 0;
 }
