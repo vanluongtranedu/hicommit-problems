@@ -6,7 +6,7 @@ int main() {
   slduong=0;
   slkhong=0;
   scanf("%d", &n);
-  for (i=0; i<=n; i+=1){
+  for (i=1; i<=n; i+=1){
     scanf("%d", &x);
     if (x>0){
       slduong++;
@@ -16,6 +16,6 @@ int main() {
       slkhong++;
     }
   }
-  printf("%d %d %d", &slduong, slam, slkhong);
+  printf("%d %d %d", slduong, slam, slkhong);
   return 0;
 }
