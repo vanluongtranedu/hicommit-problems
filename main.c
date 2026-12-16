@@ -8,6 +8,6 @@ int main() {
     a=b;
     b=tam;
   }
-  print("%lld", a)
+  printf("%lld", a);
   return 0;
 }
