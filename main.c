@@ -7,6 +7,7 @@ int main() {
     for (j=0; j<n; i+=1){
       printf("*");
     }
+    printf("\n");
   }
   return 0;
 }
