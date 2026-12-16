@@ -1,9 +1,10 @@
 #include <stdio.h>
 
 int main() 
-  float canhai =0.0;
-  int n, i dem;
-  dem=0;
+  double canhai =0.00000000000;
+  int n, i, dem;
+  dem=0
+  scanf("%d", &n)
   if (n<2){
     printf("No");
   }
@@ -16,7 +17,7 @@ int main()
   }
   if (n==0){
     printf("Yes")
-  } esle if (n!=0){
+  }esle if (n!=0){
     printf("No")
   }
   return 0;
