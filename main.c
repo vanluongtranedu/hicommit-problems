@@ -16,7 +16,7 @@ int main(){
       }
     }
   }
-  if (demm==0){
+  if (dem==0){
     printf("Yes");
   }else{
     printf("No");
