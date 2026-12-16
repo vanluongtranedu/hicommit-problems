@@ -2,8 +2,8 @@
 int main(){
   double canhai =0.00000000000;
   int n, i, dem;
-  dem=0
-  scanf("%d", &n)
+  dem=0;
+  scanf("%d", &n);
   if (n<2){
     printf("No");
   }
@@ -17,7 +17,7 @@ int main(){
   if (n==0){
     printf("Yes");
   }esle if (n!=0){
-    printf("No;
+    printf("No");
   }
   return 0;
 }
