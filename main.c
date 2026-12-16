@@ -3,7 +3,7 @@ int main(){
   int n, i, dem=0;
   scanf("%d", &n);
   if (n<2){
-    printf("No");
+    printf("NO");
     return 0;
   }
   if (n>=2){
