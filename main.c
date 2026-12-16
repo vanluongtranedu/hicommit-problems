@@ -15,9 +15,9 @@ int main(){
     }
   }
   if (dem==0){
-    printf("Yes");
+    printf("YES");
   }else{
-    printf("No");
+    printf("NO");
   }
   return 0;
 }
