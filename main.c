@@ -1,24 +1,24 @@
 #include <stdio.h>
 #include <math.h>
 int main(){
-  int canhai =0;
-  int n, i, dem;
-  dem=0;
+  int n, i, canhai, dem=0;
   scanf("%d", &n);
   if (n<2){
     printf("No");
+    return 0;
   }
-  canhai= (int)sqrt((double)n);
+  canhai= (int)sqrt(n);
   if (n>=2){
     for (i=2; i<=canhai; i+=1){
       if (n%i==0){
         dem+=1;
+        break;
       }
     }
   }
-  if (n==0){
+  if (demm==0){
     printf("Yes");
-  }else if (n!=0){
+  }else{
     printf("No");
   }
   return 0;
