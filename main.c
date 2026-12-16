@@ -8,8 +8,7 @@ int main(){
   if (n<2){
     printf("No");
   }
-  
-  canhai=int(sqrt((double)n));
+  canhai= (int)sqrt((double)n);
   if (n>=2){
     for (i=2; i<=canhai; i+=1){
       if (n%i==0){
