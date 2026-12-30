@@ -9,5 +9,6 @@ int main() {
     hieu = a-b;
     return hieu;
   }
+  printf("%d", hieuHaiSo(a,b));
   return 0;
 }
